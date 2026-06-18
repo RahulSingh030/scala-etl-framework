@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ivy-report.xsl"?>
+<ivy-report version="1.0">
+	<info
+		organisation="default"
+		module="scala-etl-framework$sources"
+		revision="0.1"
+		conf="scala-tool"
+		confs="compile, runtime, test, provided, optional, compile-internal, runtime-internal, test-internal, plugin, pom, scala-tool"
+		date="20260619033712"/>
+	<dependencies>
+		<module organisation="org.scala-lang" name="scala-compiler">
+			<revision name="2.13.18" status="release" pubdate="20251117141855" resolver="sbt-chain" artresolver="sbt-chain" homepage="https://www.scala-lang.org/" extra-info.apiURL="https://www.scala-lang.org/api/2.13.18/scala-compiler/" downloaded="false" searched="false" default="false" conf="default, compile, runtime, optional, optional(default), master" position="0">
+				<license name="Apache-2.0" url="https://www.apache.org/licenses/LICENSE-2.0"/>
+				<metadata-artifact status="no" details="" size="3439" time="0" location="C:\Users\Administrator\.ivy2\cache\org.scala-lang\scala-compiler\ivy-2.13.18.xml" searched="false" origin-is-local="false" origin-location="https://repo1.maven.org/maven2/org/scala-lang/scala-compiler/2.13.18/scala-compiler-2.13.18.pom"/>
+				<caller organisation="default" name="scala-etl-framework$sources" conf="scala-tool" rev="2.13.18" rev-constraint-default="2.13.18" rev-constraint-dynamic="2.13.18" callerrev="0.1" extra-info.apiURL="https://www.scala-lang.org/api/2.13.18/scala-compiler/"/>
+				<artifacts>
+					<artifact name="scala-compiler" type="src" ext="jar" extra-classifier="sources" status="no" details="" size="2109509" time="0" location="C:\Users\Administrator\.ivy2\cache\org.scala-lang\scala-compiler\srcs\scala-compiler-2.13.18-sources.jar">
+						<origin-location is-local="false" location="https://repo1.maven.org/maven2/org/scala-lang/scala-compiler/2.13.18/scala-compiler-2.13.18-sources.jar"/>
+					</artifact>
+				</artifacts>
+			</revision>
+		</module>
+		<module organisation="org.jline" name="jline">
+			<revision name="3.29.0" status="release" pubdate="20250130214435" resolver="sbt-chain" artresolver="sbt-chain" homepage="" downloaded="false" searched="false" default="false" conf="compile, runtime(*), master(compile), runtime, compile(*), master" position="3">
+				<license name="The BSD License" url="https://opensource.org/licenses/BSD-3-Clause"/>
+				<metadata-artifact status="no" details="" size="13191" time="0" location="C:\Users\Administrator\.ivy2\cache\org.jline\jline\ivy-3.29.0.xml" searched="false" origin-is-local="false" origin-location="https://repo1.maven.org/maven2/org/jline/jline/3.29.0/jline-3.29.0.pom"/>
+				<caller organisation="default" name="scala-etl-framework$sources" conf="scala-tool" rev="3.29.0" rev-constraint-default="3.29.0" rev-constraint-dynamic="3.29.0" callerrev="0.1"/>
+				<artifacts>
+					<artifact name="jline" type="src" ext="jar" extra-classifier="sources" status="no" details="" size="827435" time="0" location="C:\Users\Administrator\.ivy2\cache\org.jline\jline\srcs\jline-3.29.0-sources.jar">
+						<origin-location is-local="false" location="https://repo1.maven.org/maven2/org/jline/jline/3.29.0/jline-3.29.0-sources.jar"/>
+					</artifact>
+				</artifacts>
+			</revision>
+		</module>
+		<module organisation="io.github.java-diff-utils" name="java-diff-utils">
+			<revision name="4.16" status="release" pubdate="20250708043337" resolver="sbt-chain" artresolver="sbt-chain" homepage="" downloaded="false" searched="false" default="false" conf="compile, runtime(*), master(compile), runtime, compile(*), master" position="2">
+				<license name="The Apache Software License, Version 2.0" url="http://www.apache.org/licenses/LICENSE-2.0.txt"/>
+				<metadata-artifact status="no" details="" size="4513" time="0" location="C:\Users\Administrator\.ivy2\cache\io.github.java-diff-utils\java-diff-utils\ivy-4.16.xml" searched="false" origin-is-local="false" origin-location="https://repo1.maven.org/maven2/io/github/java-diff-utils/java-diff-utils/4.16/java-diff-utils-4.16.pom"/>
+				<caller organisation="default" name="scala-etl-framework$sources" conf="scala-tool" rev="4.16" rev-constraint-default="4.16" rev-constraint-dynamic="4.16" callerrev="0.1"/>
+				<artifacts>
+					<artifact name="java-diff-utils" type="src" ext="jar" extra-classifier="sources" status="no" details="" size="55285" time="0" location="C:\Users\Administrator\.ivy2\cache\io.github.java-diff-utils\java-diff-utils\srcs\java-diff-utils-4.16-sources.jar">
+						<origin-location is-local="false" location="https://repo1.maven.org/maven2/io/github/java-diff-utils/java-diff-utils/4.16/java-diff-utils-4.16-sources.jar"/>
+					</artifact>
+				</artifacts>
+			</revision>
+		</module>
+		<module organisation="org.scala-lang" name="scala-reflect">
+			<revision name="2.13.18" status="release" pubdate="20251117141855" resolver="sbt-chain" artresolver="sbt-chain" homepage="https://www.scala-lang.org/" extra-info.apiURL="https://www.scala-lang.org/api/2.13.18/scala-reflect/" downloaded="false" searched="false" default="false" conf="compile, runtime(*), master(compile), runtime, compile(*), master" position="1">
+				<license name="Apache-2.0" url="https://www.apache.org/licenses/LICENSE-2.0"/>
+				<metadata-artifact status="no" details="" size="2908" time="0" location="C:\Users\Administrator\.ivy2\cache\org.scala-lang\scala-reflect\ivy-2.13.18.xml" searched="false" origin-is-local="false" origin-location="https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.13.18/scala-reflect-2.13.18.pom"/>
+				<caller organisation="default" name="scala-etl-framework$sources" conf="scala-tool" rev="2.13.18" rev-constraint-default="2.13.18" rev-constraint-dynamic="2.13.18" callerrev="0.1" extra-info.apiURL="https://www.scala-lang.org/api/2.13.18/scala-reflect/"/>
+				<artifacts>
+					<artifact name="scala-reflect" type="src" ext="jar" extra-classifier="sources" status="no" details="" size="660137" time="0" location="C:\Users\Administrator\.ivy2\cache\org.scala-lang\scala-reflect\srcs\scala-reflect-2.13.18-sources.jar">
+						<origin-location is-local="false" location="https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.13.18/scala-reflect-2.13.18-sources.jar"/>
+					</artifact>
+				</artifacts>
+			</revision>
+		</module>
+		<module organisation="org.scala-lang" name="scala-library">
+			<revision name="2.13.18" status="release" pubdate="20251117141855" resolver="sbt-chain" artresolver="sbt-chain" homepage="https://www.scala-lang.org/" extra-info.apiURL="https://www.scala-lang.org/api/2.13.18/" downloaded="false" searched="false" default="false" conf="default, compile, runtime(*), master(compile), runtime, optional, optional(default), compile(*), master" position="4">
+				<license name="Apache-2.0" url="https://www.apache.org/licenses/LICENSE-2.0"/>
+				<metadata-artifact status="no" details="" size="2694" time="0" location="C:\Users\Administrator\.ivy2\cache\org.scala-lang\scala-library\ivy-2.13.18.xml" searched="false" origin-is-local="false" origin-location="https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.18/scala-library-2.13.18.pom"/>
+				<caller organisation="default" name="scala-etl-framework$sources" conf="scala-tool" rev="2.13.18" rev-constraint-default="2.13.18" rev-constraint-dynamic="2.13.18" callerrev="0.1" extra-info.apiURL="https://www.scala-lang.org/api/2.13.18/"/>
+				<artifacts>
+					<artifact name="scala-library" type="src" ext="jar" extra-classifier="sources" status="no" details="" size="1069506" time="0" location="C:\Users\Administrator\.ivy2\cache\org.scala-lang\scala-library\srcs\scala-library-2.13.18-sources.jar">
+						<origin-location is-local="false" location="https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.18/scala-library-2.13.18-sources.jar"/>
+					</artifact>
+				</artifacts>
+			</revision>
+		</module>
+	</dependencies>
+</ivy-report>
