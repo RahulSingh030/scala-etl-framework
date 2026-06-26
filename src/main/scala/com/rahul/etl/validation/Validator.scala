@@ -1,3 +1,5 @@
 package com.rahul.etl.validation
 
-trait Validator {}
+trait Validator[T] {
+  def validate(input: T): Either[String, T]
+}
