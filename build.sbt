@@ -1,7 +1,15 @@
 name := "scala-etl-framework"
 
-version := "0.1"
+ThisBuild / version := "0.1.0"
 
-scalaVersion := "2.13.18"
+ThisBuild / scalaVersion := "2.13.18"
 
-libraryDependencies += "org.scalatest" %% "scalatest" % "3.2.20" % Test
+lazy val root = (project in file("."))
+  .settings(
+    name := "scala-etl-framework"
+  )
+
+libraryDependencies ++= Seq(
+  "org.scalatest" %% "scalatest" % "3.2.19" % Test,
+  "com.typesafe"   % "config"    % "1.4.3"
+)
